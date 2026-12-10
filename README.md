@@ -1,3 +1,5 @@
+## Reg no:212225080007
+## Name:Aravindh R
 # CHARACTERISTICS-OF-PN-JUNCTION-DIODE
 AIM:
 Study of semiconductor diode characteristics under forward and reverse bias
